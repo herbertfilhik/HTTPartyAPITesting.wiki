@@ -27,7 +27,11 @@ application/json
 token
 xyx
 
-
+{
+    "message": "Access granted. Please use the following as a query param to proceed: firstKey: redKey",
+    "path": "/second_step",
+    "hash": "faff9c9d01bc698e84966e4dff04d9255d76bfe8"
+}
 ---
 
 
