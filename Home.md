@@ -33,6 +33,20 @@ xyx
     "hash": "faff9c9d01bc698e84966e4dff04d9255d76bfe8"
 }
 
+---
+https://test-eng-api.herokuapp.com/second_step?firstKey=redKey
 
+Accept
+application/json
+
+token
+xyx
+
+
+{
+    "message": "You have the right key and the right token! You shall progress.",
+    "path": "/last_step",
+    "nextMethod": "post with body"
+}
 
 
